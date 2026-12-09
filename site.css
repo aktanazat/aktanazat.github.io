@@ -12,3 +12,9 @@ body {
 a {
   text-underline-offset: 0.2em;
 }
+
+/* Times New Roman cap height, so the logo stands as tall as the letter X it replaces. */
+.x-logo {
+  height: 0.662em;
+  width: auto;
+}
