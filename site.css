@@ -1,6 +1,12 @@
+/* Page margins match embed.conviction.com: its container margins plus the body margin under them. */
 body {
   font-family: "Times New Roman", Times, serif;
   font-size: 1.25rem;
+  margin: 18px 24px 18px 42px;
+}
+
+@media (min-width: 768px) {
+  body { margin: 68px 8px 48px 88px; }
 }
 
 a {
