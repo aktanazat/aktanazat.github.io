@@ -17,25 +17,17 @@
     html { scrollbar-gutter: stable; }
 
     body {
-      padding: 0;
-      margin: 0;
       background-color: #fff;
       color: #000;
     }
 
-    .prose, .wide {
-      max-width: 44em;
-      margin: 0 auto;
-      padding: 0 1.5em;
-    }
-    body > .prose:first-of-type { margin-top: 25px; }
+    .prose, .wide { max-width: 44em; }
 
     a { color: #0645ad; }
     a:hover { color: #0b0080; }
     a:focus { outline: 2px solid #0645ad; outline-offset: 2px; }
 
     .back { display: inline-block; margin: 0.4em 0 0.2em; }
-    @media (min-width: 60em) { .back { position: absolute; top: 34px; left: 1.5em; margin: 0; } }
     h1 { font-size: 1.5em; margin: 0.4em 0 0.1em; }
     .date { color: #444; font-style: italic; }
     h2 { font-size: 1.17em; margin: 1.6em 0 0.4em; }
@@ -77,8 +69,8 @@
     figure { margin: 1.4em 0; }
     figure img { width: 100%; height: auto; display: block; }
     figcaption { color: #444; font-style: italic; font-size: 0.9em; margin-top: 4px; }
-    figure.portrait { max-width: 300px; margin: 1.4em auto; }
-    figure.inset { max-width: 330px; margin: 1.4em auto; }
+    figure.portrait { max-width: 300px; }
+    figure.inset { max-width: 330px; }
 
     .duo-wrap { margin: 1.4em 0; }
     .duo { display: grid; grid-template-columns: 1fr 1fr; gap: 14px; align-items: start; }
@@ -129,8 +121,6 @@
     .credits { color: #444; font-size: 0.9em; }
 
     footer { border-top: 1px solid #d9d9d9; margin-top: 2.5em; padding: 0.4em 0 2em; color: #444; font-size: 0.9em; }
-
-    @media (max-width: 760px) { .prose, .wide { padding: 0 1em; } }
   </style>
 </head>
 <body>
