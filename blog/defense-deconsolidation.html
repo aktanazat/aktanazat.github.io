@@ -10,16 +10,12 @@
     html { scrollbar-gutter: stable; }
 
     body {
-      padding: 0;
-      margin: 0;
       background-color: #fff;
       color: #000;
     }
 
     #contents {
       max-width: 44em;
-      margin: 25px auto;
-      padding: 0 1.5em;
       color: #000;
     }
 
@@ -28,7 +24,6 @@
     a:focus { outline: 2px solid #0645ad; outline-offset: 2px; }
 
     .back { display: inline-block; margin: 0.4em 0 0.2em; }
-    @media (min-width: 60em) { .back { position: absolute; top: 34px; left: 1.5em; margin: 0; } }
     h1 { font-size: 1.5em; margin: 0.4em 0 0.1em; }
     .date { color: #444; font-style: italic; }
     h3 { margin: 1.4em 0 0.4em; }
@@ -85,9 +80,7 @@
     .sim-head { display: flex; align-items: center; gap: 12px; flex-wrap: wrap; }
     .sim-status { color: #444; font-size: 0.85em; font-family: monospace; }
     .sim-stage { margin-top: 10px; }
-    #simCanvas { width: 100%; max-width: 720px; height: 320px; display: block; margin: 0 auto; border: 1px solid #d9d9d9; }
-
-    @media (max-width: 760px) { #contents { padding: 0 1em; } }
+    #simCanvas { width: 100%; max-width: 720px; height: 320px; display: block; border: 1px solid #d9d9d9; }
   </style>
 </head>
 <body>
